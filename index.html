@@ -6,159 +6,53 @@
 :root{--bg:#0f1115;--card:#171a21;--line:#262b36;--fg:#e8ecf3;--dim:#9aa4b2;--gold:#e8b45a;--wa:#25d366}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
-header{padding:18px 16px 10px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}
-h1{font-size:18px;margin:0 0 6px}
-.sub{color:var(--dim);font-size:12.5px;margin-bottom:10px}
+header{padding:16px 14px 10px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}
+h1{font-size:17px;margin:0 0 5px}
+.sub{color:var(--dim);font-size:12px;margin-bottom:9px}
 input{width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--fg);font-size:15px}
-.wrap{padding:12px 12px 40px;max-width:760px;margin:0 auto}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;margin:9px 0}
-.card.wa{border-left:3px solid var(--wa)}
-.card.tel{border-left:3px solid #3b4049}
-.head{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
-.head b{font-size:14.5px;line-height:1.25}
-.pos{color:var(--gold);font-weight:700;font-size:13px}
-.rt{color:var(--gold);font-size:12.5px}
-.bd{margin-left:auto;font-size:11px;color:var(--dim);text-transform:uppercase;letter-spacing:.6px}
+.wrap{padding:10px 10px 40px;max-width:760px;margin:0 auto}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:11px;margin:8px 0;position:relative}
+.card.verified{border-left:4px solid var(--wa)}
+.card.mobile{border-left:4px solid #b6a25a}
+.card.mention{border-left:4px solid #6b7280}
+.card.tel{border-left:4px solid #2b303a}
+.head{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap;padding-right:70px}
+.head b{font-size:14px;line-height:1.25}
+.pos{color:var(--gold);font-weight:700;font-size:12.5px}
+.rt{color:var(--gold);font-size:12px}
 .meta{color:var(--dim);font-size:12.5px;margin-top:3px}
-.small{font-size:11.5px;opacity:.8}
-.btns{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}
-.btn{display:inline-block;padding:9px 13px;border-radius:9px;font-size:13.5px;text-decoration:none;border:1px solid var(--line);color:var(--fg);background:#1f232c;cursor:pointer;font-family:inherit}
+.small{font-size:11.5px;opacity:.75}
+.alt{color:var(--wa)}
+.btns{display:flex;gap:6px;flex-wrap:wrap;margin-top:9px}
+.btn{display:inline-block;padding:8px 12px;border-radius:9px;font-size:13px;text-decoration:none;border:1px solid var(--line);color:var(--fg);background:#1f232c;cursor:pointer;font-family:inherit}
 .btn.wa{background:var(--wa);color:#08130c;border-color:var(--wa);font-weight:700}
-.btn.copy{margin-left:auto}
 .btn:active{transform:scale(.98)}
-.hint{background:#1b1f27;border-left:3px solid var(--gold);padding:10px 12px;border-radius:8px;margin:0 0 12px;font-size:12.5px;color:var(--dim)}
+.badge{position:absolute;top:9px;right:9px;font-size:9.5px;color:var(--dim);text-transform:uppercase;letter-spacing:.4px;max-width:66px;text-align:right;line-height:1.2}
+.card.verified .badge{color:var(--wa);font-weight:700}
+.hint{background:#1b1f27;border-left:3px solid var(--gold);padding:9px 11px;border-radius:8px;margin:0 0 10px;font-size:12px;color:var(--dim)}
 </style></head>
 <body>
 <header>
   <h1>Паттайя · 52 отеля</h1>
-  <div class="sub">Зелёная полоса — номер мобильный, WhatsApp откроется с готовым текстом. Серые — городские, только звонок и почта.</div>
+  <div class="sub">Зелёный — WhatsApp подтверждён на их сайте. Жёлтый — мобильный номер, WA вероятен. Серый — только звонок и почта.</div>
   <input id="q" placeholder="Поиск по названию…" autocomplete="off">
 </header>
 <div class="wrap">
-<div class="hint">Кнопка <b>WhatsApp →</b> открывает чат с отелем, текст уже в поле ввода — остаётся нажать «Отправить». Если WhatsApp не установлен на номере, откроется пустая страница — тогда звони или пиши на почту.</div>
-<div class="card wa" data-name="walking street guest house">
-  <div class="head"><span class="pos">#23</span><b>Walking Street Guest House</b><span class="rt">★ 4.2</span><span class="bd">WhatsApp</span></div>
-  <div class="meta">+66 88 206 9937</div>
-  <div class="meta small">98, 14, ตำบล หนองปรือ, Bang Lamung District, Chon Buri 20150, Thailand</div>
-  <div class="btns"><a class="btn wa" href="https://wa.me/66882069937?text=Hi%21%20Walking%20Street%20Guest%20House%20is%204.2%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F%0A%0AP.S.%20If%20this%20is%20not%20you%2C%20could%20you%20pass%20it%20to%20whoever%20handles%20the%20hotel%27s%20online%20side%3F" target="_blank">WhatsApp →</a><a class="btn call" href="tel:+66882069937">Позвонить</a><button class="btn copy" data-t="Hi! Walking Street Guest House is 4.2 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
-
-I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
-
-Want me to send what I would change first?
-
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
-</div><div class="card wa" data-name="nonze pattaya">
-  <div class="head"><span class="pos">#25</span><b>NONZE PATTAYA</b><span class="rt">★ 4.5</span><span class="bd">WhatsApp</span></div>
-  <div class="meta">+66 87 549 5555</div>
-  <div class="meta small">183 หมู่ที่ 10 183/6 6 Beach Rd, Pattaya City, Bang Lamung District, Chon Buri 20150, Thailand</div>
-  <div class="btns"><a class="btn wa" href="https://wa.me/66875495555?text=Hi%21%20NONZE%20PATTAYA%20is%204.5%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F%0A%0AP.S.%20If%20this%20is%20not%20you%2C%20could%20you%20pass%20it%20to%20whoever%20handles%20the%20hotel%27s%20online%20side%3F" target="_blank">WhatsApp →</a><a class="btn call" href="tel:+66875495555">Позвонить</a><button class="btn copy" data-t="Hi! NONZE PATTAYA is 4.5 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
-
-I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
-
-Want me to send what I would change first?
-
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
-</div><div class="card wa" data-name="lk the empress">
-  <div class="head"><span class="pos">#27</span><b>LK The Empress</b><span class="rt">★ 4.2</span><span class="bd">WhatsApp</span></div>
-  <div class="meta">+66 87 331 0888 · booking@lkpattaya.com</div>
-  <div class="meta small">240, 1 Pattaya 12 Alley, ตำบล หนองปรือ, Bang Lamung District, Chon Buri 20150, Thailand</div>
-  <div class="btns"><a class="btn wa" href="https://wa.me/66873310888?text=Hi%21%20LK%20The%20Empress%20is%204.2%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F%0A%0AP.S.%20If%20this%20is%20not%20you%2C%20could%20you%20pass%20it%20to%20whoever%20handles%20the%20hotel%27s%20online%20side%3F" target="_blank">WhatsApp →</a><a class="btn call" href="tel:+66873310888">Позвонить</a><a class="btn mail" href="mailto:booking@lkpattaya.com?subject=LK%20The%20Empress%20%E2%80%94%20Google%20rating%20and%20position&body=Hi%21%20LK%20The%20Empress%20is%204.2%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F">Email</a><button class="btn copy" data-t="Hi! LK The Empress is 4.2 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
-
-I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
-
-Want me to send what I would change first?
-
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
-</div><div class="card wa" data-name="kokotel pattaya south beach">
-  <div class="head"><span class="pos">#32</span><b>Kokotel Pattaya South Beach</b><span class="rt">★ 4.3</span><span class="bd">WhatsApp</span></div>
-  <div class="meta">+66 91 761 5335</div>
-  <div class="meta small">293, 36 Pattaya Sai 2 Rd, Pattaya City, Bang Lamung District, Chon Buri 20150, Thailand</div>
-  <div class="btns"><a class="btn wa" href="https://wa.me/66917615335?text=Hi%21%20Kokotel%20Pattaya%20South%20Beach%20is%204.3%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F%0A%0AP.S.%20If%20this%20is%20not%20you%2C%20could%20you%20pass%20it%20to%20whoever%20handles%20the%20hotel%27s%20online%20side%3F" target="_blank">WhatsApp →</a><a class="btn call" href="tel:+66917615335">Позвонить</a><button class="btn copy" data-t="Hi! Kokotel Pattaya South Beach is 4.3 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
-
-I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
-
-Want me to send what I would change first?
-
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
-</div><div class="card wa" data-name="lk emerald beach">
-  <div class="head"><span class="pos">#38</span><b>LK Emerald Beach</b><span class="rt">★ 4.6</span><span class="bd">WhatsApp</span></div>
-  <div class="meta">+66 85 196 2222 · booking@lkpattaya.com</div>
-  <div class="meta small">189 Na Kluea 20 Alley, Pattaya City, Bang Lamung District, Chon Buri 20150, Thailand</div>
-  <div class="btns"><a class="btn wa" href="https://wa.me/66851962222?text=Hi%21%20LK%20Emerald%20Beach%20is%204.6%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F%0A%0AP.S.%20If%20this%20is%20not%20you%2C%20could%20you%20pass%20it%20to%20whoever%20handles%20the%20hotel%27s%20online%20side%3F" target="_blank">WhatsApp →</a><a class="btn call" href="tel:+66851962222">Позвонить</a><a class="btn mail" href="mailto:booking@lkpattaya.com?subject=LK%20Emerald%20Beach%20%E2%80%94%20Google%20rating%20and%20position&body=Hi%21%20LK%20Emerald%20Beach%20is%204.6%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F">Email</a><button class="btn copy" data-t="Hi! LK Emerald Beach is 4.6 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
-
-I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
-
-Want me to send what I would change first?
-
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
-</div><div class="card wa" data-name="phratamnak inn guesthouse">
-  <div class="head"><span class="pos">#43</span><b>Phratamnak Inn Guesthouse</b><span class="rt">★ 4.0</span><span class="bd">WhatsApp</span></div>
-  <div class="meta">+66 87 683 2696</div>
-  <div class="meta small">366, 9 ซอย 4, ตำบล หนองปรือ, Bang Lamung District, Chon Buri 20150, Thailand</div>
-  <div class="btns"><a class="btn wa" href="https://wa.me/66876832696?text=Hi%21%20Phratamnak%20Inn%20Guesthouse%20is%204.0%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F%0A%0AP.S.%20If%20this%20is%20not%20you%2C%20could%20you%20pass%20it%20to%20whoever%20handles%20the%20hotel%27s%20online%20side%3F" target="_blank">WhatsApp →</a><a class="btn call" href="tel:+66876832696">Позвонить</a><button class="btn copy" data-t="Hi! Phratamnak Inn Guesthouse is 4.0 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
-
-I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
-
-Want me to send what I would change first?
-
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
-</div><div class="card wa" data-name="land royal residence pattaya">
-  <div class="head"><span class="pos">#49</span><b>Land Royal Residence Pattaya</b><span class="rt">★ 4.1</span><span class="bd">WhatsApp</span></div>
-  <div class="meta">+66 98 862 1888</div>
-  <div class="meta small">193 131-135 Bang Lamung District, Chon Buri 20150, Thailand</div>
-  <div class="btns"><a class="btn wa" href="https://wa.me/66988621888?text=Hi%21%20Land%20Royal%20Residence%20Pattaya%20is%204.1%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F%0A%0AP.S.%20If%20this%20is%20not%20you%2C%20could%20you%20pass%20it%20to%20whoever%20handles%20the%20hotel%27s%20online%20side%3F" target="_blank">WhatsApp →</a><a class="btn call" href="tel:+66988621888">Позвонить</a><button class="btn copy" data-t="Hi! Land Royal Residence Pattaya is 4.1 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
-
-I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
-
-Want me to send what I would change first?
-
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
-</div><div class="card wa" data-name="prima house pattaya">
-  <div class="head"><span class="pos">#54</span><b>Prima House Pattaya</b><span class="rt">★ 4.4</span><span class="bd">WhatsApp</span></div>
-  <div class="meta">+66 97 952 4633</div>
-  <div class="meta small">534 36 Soi Na Kluea 12, Pattaya City, Bang Lamung District, Chon Buri 20150, Thailand</div>
-  <div class="btns"><a class="btn wa" href="https://wa.me/66979524633?text=Hi%21%20Prima%20House%20Pattaya%20is%204.4%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F%0A%0AP.S.%20If%20this%20is%20not%20you%2C%20could%20you%20pass%20it%20to%20whoever%20handles%20the%20hotel%27s%20online%20side%3F" target="_blank">WhatsApp →</a><a class="btn call" href="tel:+66979524633">Позвонить</a><button class="btn copy" data-t="Hi! Prima House Pattaya is 4.4 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
-
-I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
-
-Want me to send what I would change first?
-
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
-</div><div class="card wa" data-name="birds &amp; bees resort">
-  <div class="head"><span class="pos">#64</span><b>Birds &amp; Bees Resort</b><span class="rt">★ 4.4</span><span class="bd">WhatsApp</span></div>
-  <div class="meta">+66 93 118 5525 · bb@birdsandbeesresort.com</div>
-  <div class="meta small">366, 11 หมู่ที่ 12 Phra Tam Nak 4 Alley, ตำบล หนองปรือ, Bang Lamung District, Chon Buri 20150, T</div>
-  <div class="btns"><a class="btn wa" href="https://wa.me/66931185525?text=Hi%21%20Birds%20%26%20Bees%20Resort%20is%204.4%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F%0A%0AP.S.%20If%20this%20is%20not%20you%2C%20could%20you%20pass%20it%20to%20whoever%20handles%20the%20hotel%27s%20online%20side%3F" target="_blank">WhatsApp →</a><a class="btn call" href="tel:+66931185525">Позвонить</a><a class="btn mail" href="mailto:bb@birdsandbeesresort.com?subject=Birds%20%26%20Bees%20Resort%20%E2%80%94%20Google%20rating%20and%20position&body=Hi%21%20Birds%20%26%20Bees%20Resort%20is%204.4%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F">Email</a><button class="btn copy" data-t="Hi! Birds &amp; Bees Resort is 4.4 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
-
-I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
-
-Want me to send what I would change first?
-
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
-</div><div class="card wa" data-name="s lodge pattaya">
-  <div class="head"><span class="pos">#65</span><b>S lodge Pattaya</b><span class="rt">★ 4.0</span><span class="bd">WhatsApp</span></div>
-  <div class="meta">+66 96 878 8665 · reservation@slodgepattaya.com</div>
-  <div class="meta small">380 หมู่ที่ 9 Pattaya Soi 2, ตำบล หนองปรือ Bang Lamung District, Chon Buri 20150, Thailand</div>
-  <div class="btns"><a class="btn wa" href="https://wa.me/66968788665?text=Hi%21%20S%20lodge%20Pattaya%20is%204.0%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F%0A%0AP.S.%20If%20this%20is%20not%20you%2C%20could%20you%20pass%20it%20to%20whoever%20handles%20the%20hotel%27s%20online%20side%3F" target="_blank">WhatsApp →</a><a class="btn call" href="tel:+66968788665">Позвонить</a><a class="btn mail" href="mailto:reservation@slodgepattaya.com?subject=S%20lodge%20Pattaya%20%E2%80%94%20Google%20rating%20and%20position&body=Hi%21%20S%20lodge%20Pattaya%20is%204.0%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F">Email</a><button class="btn copy" data-t="Hi! S lodge Pattaya is 4.0 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
-
-I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
-
-Want me to send what I would change first?
-
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
-</div><div class="card tel" data-name="citrus grande hotel pattaya by compass hospitality">
-  <div class="head"><span class="pos">#19</span><b>Citrus Grande Hotel Pattaya by Compass Hospitality</b><span class="rt">★ 3.8</span><span class="bd">телефон</span></div>
+<div class="hint"><b>WhatsApp →</b> открывает чат с готовым текстом. WhatsApp не гарантирует, что номер зарегистрирован — это выясняется при первом сообщении (или «invalid number»).</div>
+<div class="card mention" data-name="citrus grande hotel pattaya by compass hospitality">
+  <div class="head"><span class="pos">#19</span><b>Citrus Grande Hotel Pattaya by Compass Hospitality</b><span class="rt">★ 3.8</span></div>
   <div class="meta">+66 38 103 222 · enquiry@citrusgrandepattaya.com</div>
   <div class="meta small">579, Khao, Phra Tamnak, Pattaya City, Bang Lamung District, Chon Buri 20150, Thailand</div>
-  <div class="btns"><a class="btn call" href="tel:+6638103222">Позвонить</a><a class="btn mail" href="mailto:enquiry@citrusgrandepattaya.com?subject=Citrus%20Grande%20Hotel%20Pattaya%20by%20Compass%20Hospitality%20%E2%80%94%20Google%20rating%20and%20position&body=Hi%21%20Citrus%20Grande%20Hotel%20Pattaya%20by%20Compass%20Hospitality%20is%203.8%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F">Email</a><button class="btn copy" data-t="Hi! Citrus Grande Hotel Pattaya by Compass Hospitality is 3.8 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
+  <div class="btns"><a class="btn wa" href="https://wa.me/6638103222?text=Hi%21%20Citrus%20Grande%20Hotel%20Pattaya%20by%20Compass%20Hospitality%20is%203.8%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F%0A%0AP.S.%20If%20this%20is%20not%20you%2C%20could%20you%20pass%20it%20to%20whoever%20handles%20the%20hotel%27s%20online%20side%3F" target="_blank">WhatsApp →</a><a class="btn call" href="tel:+6638103222">Позвонить</a><a class="btn mail" href="mailto:enquiry@citrusgrandepattaya.com?subject=Citrus%20Grande%20Hotel%20Pattaya%20by%20Compass%20Hospitality%20%E2%80%94%20Google%20rating%20and%20position&body=Hi%21%20Citrus%20Grande%20Hotel%20Pattaya%20by%20Compass%20Hospitality%20is%203.8%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F">Email</a><button class="btn copy" data-t="Hi! Citrus Grande Hotel Pattaya by Compass Hospitality is 3.8 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
 
 I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">WA упомянут на сайте</div>
 </div><div class="card tel" data-name="glow pattaya">
-  <div class="head"><span class="pos">#20</span><b>GLOW Pattaya</b><span class="rt">★ 4.1</span><span class="bd">телефон</span></div>
+  <div class="head"><span class="pos">#20</span><b>GLOW Pattaya</b><span class="rt">★ 4.1</span></div>
   <div class="meta">+66 38 410 022</div>
   <div class="meta small">193 949 Pattaya 3rd Rd, Muang Pattaya, Bang Lamung District, Chon Buri 20150, Thailand</div>
   <div class="btns"><a class="btn call" href="tel:+6638410022">Позвонить</a><button class="btn copy" data-t="Hi! GLOW Pattaya is 4.1 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
@@ -167,9 +61,10 @@ I take the three things Google ranks you by: the profile, the photos and the rev
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">только звонок/почта</div>
 </div><div class="card tel" data-name="baywalk residence">
-  <div class="head"><span class="pos">#21</span><b>Baywalk Residence</b><span class="rt">★ 4.1</span><span class="bd">телефон</span></div>
+  <div class="head"><span class="pos">#21</span><b>Baywalk Residence</b><span class="rt">★ 4.1</span></div>
   <div class="meta">+66 38 711 300 · info@baywalkresidencepattaya.com</div>
   <div class="meta small">555 5-6 หมู่ที่ 10 Beach Rd, Muang Pattaya, Bang Lamung District, Chon Buri 20150, Thailand</div>
   <div class="btns"><a class="btn call" href="tel:+6638711300">Позвонить</a><a class="btn mail" href="mailto:info@baywalkresidencepattaya.com?subject=Baywalk%20Residence%20%E2%80%94%20Google%20rating%20and%20position&body=Hi%21%20Baywalk%20Residence%20is%204.1%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F">Email</a><button class="btn copy" data-t="Hi! Baywalk Residence is 4.1 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
@@ -178,9 +73,10 @@ I take the three things Google ranks you by: the profile, the photos and the rev
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">только звонок/почта</div>
 </div><div class="card tel" data-name="serenotel pattaya beach front">
-  <div class="head"><span class="pos">#22</span><b>Serenotel Pattaya Beach Front</b><span class="rt">★ 3.8</span><span class="bd">телефон</span></div>
+  <div class="head"><span class="pos">#22</span><b>Serenotel Pattaya Beach Front</b><span class="rt">★ 3.8</span></div>
   <div class="meta">+66 38 424 637</div>
   <div class="meta small">481, หมู่ที่ 10 Beach Rd, Pattaya City, Bang Lamung District, Chon Buri 20150, Thailand</div>
   <div class="btns"><a class="btn call" href="tel:+6638424637">Позвонить</a><button class="btn copy" data-t="Hi! Serenotel Pattaya Beach Front is 3.8 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
@@ -189,20 +85,46 @@ I take the three things Google ranks you by: the profile, the photos and the rev
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">только звонок/почта</div>
+</div><div class="card mobile" data-name="walking street guest house">
+  <div class="head"><span class="pos">#23</span><b>Walking Street Guest House</b><span class="rt">★ 4.2</span></div>
+  <div class="meta">+66 88 206 9937</div>
+  <div class="meta small">98, 14, ตำบล หนองปรือ, Bang Lamung District, Chon Buri 20150, Thailand</div>
+  <div class="btns"><a class="btn wa" href="https://wa.me/66882069937?text=Hi%21%20Walking%20Street%20Guest%20House%20is%204.2%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F%0A%0AP.S.%20If%20this%20is%20not%20you%2C%20could%20you%20pass%20it%20to%20whoever%20handles%20the%20hotel%27s%20online%20side%3F" target="_blank">WhatsApp →</a><a class="btn call" href="tel:+66882069937">Позвонить</a><button class="btn copy" data-t="Hi! Walking Street Guest House is 4.2 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
+
+I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
+
+Want me to send what I would change first?
+
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">мобильный — WA вероятен</div>
 </div><div class="card tel" data-name="best western plus nexen pattaya">
-  <div class="head"><span class="pos">#24</span><b>Best Western Plus Nexen Pattaya</b><span class="rt">★ 4.4</span><span class="bd">телефон</span></div>
+  <div class="head"><span class="pos">#24</span><b>Best Western Plus Nexen Pattaya</b><span class="rt">★ 4.4</span></div>
   <div class="meta">+66 33 112 999 · rsvn@bwplusnexen.com</div>
-  <div class="meta small">8, ตำบล, 159 หมู่ที่ 6 N Pattaya Rd, Pattaya City, Bang Lamung District, Chon Buri 20150, Thaila</div>
+  <div class="meta small">8, ตำบล, 159 หมู่ที่ 6 N Pattaya Rd, Pattaya City, Bang Lamung District, Chon Buri 20150, Th</div>
   <div class="btns"><a class="btn call" href="tel:+6633112999">Позвонить</a><a class="btn mail" href="mailto:rsvn@bwplusnexen.com?subject=Best%20Western%20Plus%20Nexen%20Pattaya%20%E2%80%94%20Google%20rating%20and%20position&body=Hi%21%20Best%20Western%20Plus%20Nexen%20Pattaya%20is%204.4%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F">Email</a><button class="btn copy" data-t="Hi! Best Western Plus Nexen Pattaya is 4.4 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
 
 I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">только звонок/почта</div>
+</div><div class="card mobile" data-name="nonze pattaya">
+  <div class="head"><span class="pos">#25</span><b>NONZE PATTAYA</b><span class="rt">★ 4.5</span></div>
+  <div class="meta">+66 87 549 5555</div>
+  <div class="meta small">183 หมู่ที่ 10 183/6 6 Beach Rd, Pattaya City, Bang Lamung District, Chon Buri 20150, Thaila</div>
+  <div class="btns"><a class="btn wa" href="https://wa.me/66875495555?text=Hi%21%20NONZE%20PATTAYA%20is%204.5%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F%0A%0AP.S.%20If%20this%20is%20not%20you%2C%20could%20you%20pass%20it%20to%20whoever%20handles%20the%20hotel%27s%20online%20side%3F" target="_blank">WhatsApp →</a><a class="btn call" href="tel:+66875495555">Позвонить</a><button class="btn copy" data-t="Hi! NONZE PATTAYA is 4.5 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
+
+I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
+
+Want me to send what I would change first?
+
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">мобильный — WA вероятен</div>
 </div><div class="card tel" data-name="b2 south pattaya premier hotel">
-  <div class="head"><span class="pos">#26</span><b>B2 South Pattaya Premier Hotel</b><span class="rt">★ 4.3</span><span class="bd">телефон</span></div>
+  <div class="head"><span class="pos">#26</span><b>B2 South Pattaya Premier Hotel</b><span class="rt">★ 4.3</span></div>
   <div class="meta">+66 33 000 299 · info@b2hotel.com</div>
   <div class="meta small">321 9 หมู่ที่ 10 Muang Pattaya, Bang Lamung District, Chon Buri 20150, Thailand</div>
   <div class="btns"><a class="btn call" href="tel:+6633000299">Позвонить</a><a class="btn mail" href="mailto:info@b2hotel.com?subject=B2%20South%20Pattaya%20Premier%20Hotel%20%E2%80%94%20Google%20rating%20and%20position&body=Hi%21%20B2%20South%20Pattaya%20Premier%20Hotel%20is%204.3%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F">Email</a><button class="btn copy" data-t="Hi! B2 South Pattaya Premier Hotel is 4.3 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
@@ -211,20 +133,34 @@ I take the three things Google ranks you by: the profile, the photos and the rev
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
-</div><div class="card tel" data-name="siam@siam design hotel pattaya">
-  <div class="head"><span class="pos">#28</span><b>Siam@Siam Design Hotel Pattaya</b><span class="rt">★ 4.4</span><span class="bd">телефон</span></div>
-  <div class="meta">+66 38 930 600 · central.rsvn@siamatsiam.com</div>
-  <div class="meta small">390 หมู่ที่ 9 Pattaya Sai Song Rd, ตำบล หนองปรือ Bang Lamung District, Chon Buri 20150, Thailand</div>
-  <div class="btns"><a class="btn call" href="tel:+6638930600">Позвонить</a><a class="btn mail" href="mailto:central.rsvn@siamatsiam.com?subject=Siam%40Siam%20Design%20Hotel%20Pattaya%20%E2%80%94%20Google%20rating%20and%20position&body=Hi%21%20Siam%40Siam%20Design%20Hotel%20Pattaya%20is%204.4%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F">Email</a><button class="btn copy" data-t="Hi! Siam@Siam Design Hotel Pattaya is 4.4 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">только звонок/почта</div>
+</div><div class="card mobile" data-name="lk the empress">
+  <div class="head"><span class="pos">#27</span><b>LK The Empress</b><span class="rt">★ 4.2</span></div>
+  <div class="meta">+66 87 331 0888 · booking@lkpattaya.com</div>
+  <div class="meta small">240, 1 Pattaya 12 Alley, ตำบล หนองปรือ, Bang Lamung District, Chon Buri 20150, Thailand</div>
+  <div class="btns"><a class="btn wa" href="https://wa.me/66873310888?text=Hi%21%20LK%20The%20Empress%20is%204.2%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F%0A%0AP.S.%20If%20this%20is%20not%20you%2C%20could%20you%20pass%20it%20to%20whoever%20handles%20the%20hotel%27s%20online%20side%3F" target="_blank">WhatsApp →</a><a class="btn call" href="tel:+66873310888">Позвонить</a><a class="btn mail" href="mailto:booking@lkpattaya.com?subject=LK%20The%20Empress%20%E2%80%94%20Google%20rating%20and%20position&body=Hi%21%20LK%20The%20Empress%20is%204.2%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F">Email</a><button class="btn copy" data-t="Hi! LK The Empress is 4.2 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
 
 I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">мобильный — WA вероятен</div>
+</div><div class="card verified" data-name="siam@siam design hotel pattaya">
+  <div class="head"><span class="pos">#28</span><b>Siam@Siam Design Hotel Pattaya</b><span class="rt">★ 4.4</span></div>
+  <div class="meta">+66 38 930 600 · central.rsvn@siamatsiam.com <span class="alt">WA с сайта: +66939592582</span></div>
+  <div class="meta small">390 หมู่ที่ 9 Pattaya Sai Song Rd, ตำบล หนองปรือ Bang Lamung District, Chon Buri 20150, Thai</div>
+  <div class="btns"><a class="btn wa" href="https://wa.me/66939592582?text=Hi%21%20Siam%40Siam%20Design%20Hotel%20Pattaya%20is%204.4%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F%0A%0AP.S.%20If%20this%20is%20not%20you%2C%20could%20you%20pass%20it%20to%20whoever%20handles%20the%20hotel%27s%20online%20side%3F" target="_blank">WhatsApp →</a><a class="btn call" href="tel:+6638930600">Позвонить</a><a class="btn mail" href="mailto:central.rsvn@siamatsiam.com?subject=Siam%40Siam%20Design%20Hotel%20Pattaya%20%E2%80%94%20Google%20rating%20and%20position&body=Hi%21%20Siam%40Siam%20Design%20Hotel%20Pattaya%20is%204.4%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F">Email</a><button class="btn copy" data-t="Hi! Siam@Siam Design Hotel Pattaya is 4.4 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
+
+I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
+
+Want me to send what I would change first?
+
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">WhatsApp ✓ на сайте</div>
 </div><div class="card tel" data-name="sunbeam hotel pattaya">
-  <div class="head"><span class="pos">#29</span><b>Sunbeam Hotel Pattaya</b><span class="rt">★ 4.2</span><span class="bd">телефон</span></div>
+  <div class="head"><span class="pos">#29</span><b>Sunbeam Hotel Pattaya</b><span class="rt">★ 4.2</span></div>
   <div class="meta">+66 38 427 120</div>
   <div class="meta small">217 27 Beach Rd, Pattaya City, Bang Lamung District, Chon Buri 20150, Thailand</div>
   <div class="btns"><a class="btn call" href="tel:+6638427120">Позвонить</a><button class="btn copy" data-t="Hi! Sunbeam Hotel Pattaya is 4.2 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
@@ -233,9 +169,10 @@ I take the three things Google ranks you by: the profile, the photos and the rev
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">только звонок/почта</div>
 </div><div class="card tel" data-name="natural beach hotel">
-  <div class="head"><span class="pos">#30</span><b>Natural Beach Hotel</b><span class="rt">★ 3.5</span><span class="bd">телефон</span></div>
+  <div class="head"><span class="pos">#30</span><b>Natural Beach Hotel</b><span class="rt">★ 3.5</span></div>
   <div class="meta">+66 38 429 239</div>
   <div class="meta small">216, ซอย Pattaya 11, Muang Pattaya, Bang Lamung District, Chon Buri 20150, Thailand</div>
   <div class="btns"><a class="btn call" href="tel:+6638429239">Позвонить</a><button class="btn copy" data-t="Hi! Natural Beach Hotel is 3.5 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
@@ -244,42 +181,58 @@ I take the three things Google ranks you by: the profile, the photos and the rev
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">только звонок/почта</div>
 </div><div class="card tel" data-name="royal palace hotel - pattaya">
-  <div class="head"><span class="pos">#31</span><b>Royal Palace Hotel - Pattaya</b><span class="rt">★ 4.0</span><span class="bd">телефон</span></div>
+  <div class="head"><span class="pos">#31</span><b>Royal Palace Hotel - Pattaya</b><span class="rt">★ 4.0</span></div>
   <div class="meta">+66 38 426 262 · info@royalpalacepattaya.com</div>
-  <div class="meta small">215 หมู่ที่ 10 Pattaya Sai Song Rd, ตำบล หนองปรือ, Bang Lamung District, Chon Buri 20260, Thaila</div>
+  <div class="meta small">215 หมู่ที่ 10 Pattaya Sai Song Rd, ตำบล หนองปรือ, Bang Lamung District, Chon Buri 20260, Th</div>
   <div class="btns"><a class="btn call" href="tel:+6638426262">Позвонить</a><a class="btn mail" href="mailto:info@royalpalacepattaya.com?subject=Royal%20Palace%20Hotel%20%E2%80%94%20Google%20rating%20and%20position&body=Hi%21%20Royal%20Palace%20Hotel%20is%204.0%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F">Email</a><button class="btn copy" data-t="Hi! Royal Palace Hotel is 4.0 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
 
 I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">только звонок/почта</div>
+</div><div class="card mobile" data-name="kokotel pattaya south beach">
+  <div class="head"><span class="pos">#32</span><b>Kokotel Pattaya South Beach</b><span class="rt">★ 4.3</span></div>
+  <div class="meta">+66 91 761 5335</div>
+  <div class="meta small">293, 36 Pattaya Sai 2 Rd, Pattaya City, Bang Lamung District, Chon Buri 20150, Thailand</div>
+  <div class="btns"><a class="btn wa" href="https://wa.me/66917615335?text=Hi%21%20Kokotel%20Pattaya%20South%20Beach%20is%204.3%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F%0A%0AP.S.%20If%20this%20is%20not%20you%2C%20could%20you%20pass%20it%20to%20whoever%20handles%20the%20hotel%27s%20online%20side%3F" target="_blank">WhatsApp →</a><a class="btn call" href="tel:+66917615335">Позвонить</a><button class="btn copy" data-t="Hi! Kokotel Pattaya South Beach is 4.3 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
+
+I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
+
+Want me to send what I would change first?
+
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">мобильный — WA вероятен</div>
 </div><div class="card tel" data-name="flipper lodge hotel">
-  <div class="head"><span class="pos">#33</span><b>Flipper Lodge Hotel</b><span class="rt">★ 4.1</span><span class="bd">телефон</span></div>
+  <div class="head"><span class="pos">#33</span><b>Flipper Lodge Hotel</b><span class="rt">★ 4.1</span></div>
   <div class="meta">+66 38 426 401</div>
-  <div class="meta small">WVPM+C72, 520/1 ถนน Pattaya 8 Alley, Muang Pattaya, Bang Lamung District, Chon Buri 20150, Thail</div>
+  <div class="meta small">WVPM+C72, 520/1 ถนน Pattaya 8 Alley, Muang Pattaya, Bang Lamung District, Chon Buri 20150, T</div>
   <div class="btns"><a class="btn call" href="tel:+6638426401">Позвонить</a><button class="btn copy" data-t="Hi! Flipper Lodge Hotel is 4.1 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
 
 I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
-</div><div class="card tel" data-name="easy planet pattaya">
-  <div class="head"><span class="pos">#34</span><b>Easy Planet Pattaya</b><span class="rt">★ 3.9</span><span class="bd">телефон</span></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">только звонок/почта</div>
+</div><div class="card mention" data-name="easy planet pattaya">
+  <div class="head"><span class="pos">#34</span><b>Easy Planet Pattaya</b><span class="rt">★ 3.9</span></div>
   <div class="meta">+66 38 427 245 · th@easyplanethotels.com</div>
   <div class="meta small">255 7 Pattaya Sai Song Rd, ตำบล หนองปรือ, Bang Lamung District, Chon Buri 20150, Thailand</div>
-  <div class="btns"><a class="btn call" href="tel:+6638427245">Позвонить</a><a class="btn mail" href="mailto:th@easyplanethotels.com?subject=Easy%20Planet%20Pattaya%20%E2%80%94%20Google%20rating%20and%20position&body=Hi%21%20Easy%20Planet%20Pattaya%20is%203.9%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F">Email</a><button class="btn copy" data-t="Hi! Easy Planet Pattaya is 3.9 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
+  <div class="btns"><a class="btn wa" href="https://wa.me/6638427245?text=Hi%21%20Easy%20Planet%20Pattaya%20is%203.9%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F%0A%0AP.S.%20If%20this%20is%20not%20you%2C%20could%20you%20pass%20it%20to%20whoever%20handles%20the%20hotel%27s%20online%20side%3F" target="_blank">WhatsApp →</a><a class="btn call" href="tel:+6638427245">Позвонить</a><a class="btn mail" href="mailto:th@easyplanethotels.com?subject=Easy%20Planet%20Pattaya%20%E2%80%94%20Google%20rating%20and%20position&body=Hi%21%20Easy%20Planet%20Pattaya%20is%203.9%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F">Email</a><button class="btn copy" data-t="Hi! Easy Planet Pattaya is 3.9 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
 
 I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">WA упомянут на сайте</div>
 </div><div class="card tel" data-name="intercontinental pattaya resort by ihg">
-  <div class="head"><span class="pos">#35</span><b>InterContinental Pattaya Resort by IHG</b><span class="rt">★ 4.6</span><span class="bd">телефон</span></div>
+  <div class="head"><span class="pos">#35</span><b>InterContinental Pattaya Resort by IHG</b><span class="rt">★ 4.6</span></div>
   <div class="meta">+66 38 259 888</div>
   <div class="meta small">Pattaya, 437 Phra Tamnak, Pattaya City, Road, Chon Buri 20150, Thailand</div>
   <div class="btns"><a class="btn call" href="tel:+6638259888">Позвонить</a><button class="btn copy" data-t="Hi! InterContinental Pattaya Resort by IHG is 4.6 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
@@ -288,9 +241,10 @@ I take the three things Google ranks you by: the profile, the photos and the rev
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">только звонок/почта</div>
 </div><div class="card tel" data-name="amari pattaya">
-  <div class="head"><span class="pos">#36</span><b>Amari Pattaya</b><span class="rt">★ 4.6</span><span class="bd">телефон</span></div>
+  <div class="head"><span class="pos">#36</span><b>Amari Pattaya</b><span class="rt">★ 4.6</span></div>
   <div class="meta">+66 38 418 418</div>
   <div class="meta small">240 Beach Rd, Pattaya City, Bang Lamung District, Chon Buri 20150, Thailand</div>
   <div class="btns"><a class="btn call" href="tel:+6638418418">Позвонить</a><button class="btn copy" data-t="Hi! Amari Pattaya is 4.6 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
@@ -299,20 +253,34 @@ I take the three things Google ranks you by: the profile, the photos and the rev
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
-</div><div class="card tel" data-name="seven zea">
-  <div class="head"><span class="pos">#37</span><b>Seven Zea</b><span class="rt">★ 3.6</span><span class="bd">телефон</span></div>
-  <div class="meta">+66 38 412 888</div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">только звонок/почта</div>
+</div><div class="card verified" data-name="seven zea">
+  <div class="head"><span class="pos">#37</span><b>Seven Zea</b><span class="rt">★ 3.6</span></div>
+  <div class="meta">+66 38 412 888 <span class="alt">WA с сайта: +6281517000111</span></div>
   <div class="meta small">หมู่ที่ 9 225/62 N Pattaya Rd, Bang Lamung District, Chon Buri 20150, Thailand</div>
-  <div class="btns"><a class="btn call" href="tel:+6638412888">Позвонить</a><button class="btn copy" data-t="Hi! Seven Zea is 3.6 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
+  <div class="btns"><a class="btn wa" href="https://wa.me/6281517000111?text=Hi%21%20Seven%20Zea%20is%203.6%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F%0A%0AP.S.%20If%20this%20is%20not%20you%2C%20could%20you%20pass%20it%20to%20whoever%20handles%20the%20hotel%27s%20online%20side%3F" target="_blank">WhatsApp →</a><a class="btn call" href="tel:+6638412888">Позвонить</a><button class="btn copy" data-t="Hi! Seven Zea is 3.6 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
 
 I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">WhatsApp ✓ на сайте</div>
+</div><div class="card mobile" data-name="lk emerald beach">
+  <div class="head"><span class="pos">#38</span><b>LK Emerald Beach</b><span class="rt">★ 4.6</span></div>
+  <div class="meta">+66 85 196 2222 · booking@lkpattaya.com</div>
+  <div class="meta small">189 Na Kluea 20 Alley, Pattaya City, Bang Lamung District, Chon Buri 20150, Thailand</div>
+  <div class="btns"><a class="btn wa" href="https://wa.me/66851962222?text=Hi%21%20LK%20Emerald%20Beach%20is%204.6%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F%0A%0AP.S.%20If%20this%20is%20not%20you%2C%20could%20you%20pass%20it%20to%20whoever%20handles%20the%20hotel%27s%20online%20side%3F" target="_blank">WhatsApp →</a><a class="btn call" href="tel:+66851962222">Позвонить</a><a class="btn mail" href="mailto:booking@lkpattaya.com?subject=LK%20Emerald%20Beach%20%E2%80%94%20Google%20rating%20and%20position&body=Hi%21%20LK%20Emerald%20Beach%20is%204.6%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F">Email</a><button class="btn copy" data-t="Hi! LK Emerald Beach is 4.6 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
+
+I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
+
+Want me to send what I would change first?
+
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">мобильный — WA вероятен</div>
 </div><div class="card tel" data-name="the zign hotel pattaya">
-  <div class="head"><span class="pos">#39</span><b>The Zign Hotel Pattaya</b><span class="rt">★ 4.3</span><span class="bd">телефон</span></div>
+  <div class="head"><span class="pos">#39</span><b>The Zign Hotel Pattaya</b><span class="rt">★ 4.3</span></div>
   <div class="meta">+66 38 909 800</div>
   <div class="meta small">555 65 Moo 5 12 NAKLUA RD Muang Pattaya, Bang Lamung District, Chon Buri 20150, Thailand</div>
   <div class="btns"><a class="btn call" href="tel:+6638909800">Позвонить</a><button class="btn copy" data-t="Hi! The Zign Hotel Pattaya is 4.3 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
@@ -321,9 +289,10 @@ I take the three things Google ranks you by: the profile, the photos and the rev
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">только звонок/почта</div>
 </div><div class="card tel" data-name="levana hotel pattaya">
-  <div class="head"><span class="pos">#40</span><b>Levana Hotel Pattaya</b><span class="rt">★ 4.5</span><span class="bd">телефон</span></div>
+  <div class="head"><span class="pos">#40</span><b>Levana Hotel Pattaya</b><span class="rt">★ 4.5</span></div>
   <div class="meta">+66 38 411 854</div>
   <div class="meta small">หมู่ที่ 9 192/10 Central Pattaya Rd, Bang Lamung District, Chon Buri 20150, Thailand</div>
   <div class="btns"><a class="btn call" href="tel:+6638411854">Позвонить</a><button class="btn copy" data-t="Hi! Levana Hotel Pattaya is 4.5 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
@@ -332,9 +301,10 @@ I take the three things Google ranks you by: the profile, the photos and the rev
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">только звонок/почта</div>
 </div><div class="card tel" data-name="centre point prime hotel pattaya">
-  <div class="head"><span class="pos">#41</span><b>Centre Point Prime Hotel Pattaya</b><span class="rt">★ 4.3</span><span class="bd">телефон</span></div>
+  <div class="head"><span class="pos">#41</span><b>Centre Point Prime Hotel Pattaya</b><span class="rt">★ 4.3</span></div>
   <div class="meta">+66 38 186 888 · chidlom@centrepoint.com</div>
   <div class="meta small">275 Sukhumvit Rd, Muang Pattaya, Bang Lamung District, Chon Buri 20150, Thailand</div>
   <div class="btns"><a class="btn call" href="tel:+6638186888">Позвонить</a><a class="btn mail" href="mailto:chidlom@centrepoint.com?subject=Centre%20Point%20Prime%20Hotel%20Pattaya%20%E2%80%94%20Google%20rating%20and%20position&body=Hi%21%20Centre%20Point%20Prime%20Hotel%20Pattaya%20is%204.3%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F">Email</a><button class="btn copy" data-t="Hi! Centre Point Prime Hotel Pattaya is 4.3 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
@@ -343,53 +313,70 @@ I take the three things Google ranks you by: the profile, the photos and the rev
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">только звонок/почта</div>
 </div><div class="card tel" data-name="mercure pattaya ocean resort">
-  <div class="head"><span class="pos">#42</span><b>Mercure Pattaya Ocean Resort</b><span class="rt">★ 4.6</span><span class="bd">телефон</span></div>
+  <div class="head"><span class="pos">#42</span><b>Mercure Pattaya Ocean Resort</b><span class="rt">★ 4.6</span></div>
   <div class="meta">+66 38 769 688</div>
-  <div class="meta small">463, Nhongprue, 100 Pattaya Soi 2, Pattaya City, Bang Lamung District, Chang Wat Chon Buri 20150</div>
+  <div class="meta small">463, Nhongprue, 100 Pattaya Soi 2, Pattaya City, Bang Lamung District, Chang Wat Chon Buri 2</div>
   <div class="btns"><a class="btn call" href="tel:+6638769688">Позвонить</a><button class="btn copy" data-t="Hi! Mercure Pattaya Ocean Resort is 4.6 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
 
 I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">только звонок/почта</div>
+</div><div class="card mobile" data-name="phratamnak inn guesthouse">
+  <div class="head"><span class="pos">#43</span><b>Phratamnak Inn Guesthouse</b><span class="rt">★ 4.0</span></div>
+  <div class="meta">+66 87 683 2696</div>
+  <div class="meta small">366, 9 ซอย 4, ตำบล หนองปรือ, Bang Lamung District, Chon Buri 20150, Thailand</div>
+  <div class="btns"><a class="btn wa" href="https://wa.me/66876832696?text=Hi%21%20Phratamnak%20Inn%20Guesthouse%20is%204.0%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F%0A%0AP.S.%20If%20this%20is%20not%20you%2C%20could%20you%20pass%20it%20to%20whoever%20handles%20the%20hotel%27s%20online%20side%3F" target="_blank">WhatsApp →</a><a class="btn call" href="tel:+66876832696">Позвонить</a><button class="btn copy" data-t="Hi! Phratamnak Inn Guesthouse is 4.0 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
+
+I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
+
+Want me to send what I would change first?
+
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">мобильный — WA вероятен</div>
 </div><div class="card tel" data-name="cross pattaya pratamnak">
-  <div class="head"><span class="pos">#44</span><b>Cross Pattaya Pratamnak</b><span class="rt">★ 4.8</span><span class="bd">телефон</span></div>
+  <div class="head"><span class="pos">#44</span><b>Cross Pattaya Pratamnak</b><span class="rt">★ 4.8</span></div>
   <div class="meta">+66 33 266 155 · resm.pp@crosshotels.com</div>
-  <div class="meta small">286, WV95+F76, 4 M.12 Kasetsin, Pattaya City, Bang Lamung District, Chon Buri 20150, Thailand</div>
+  <div class="meta small">286, WV95+F76, 4 M.12 Kasetsin, Pattaya City, Bang Lamung District, Chon Buri 20150, Thailan</div>
   <div class="btns"><a class="btn call" href="tel:+6633266155">Позвонить</a><a class="btn mail" href="mailto:resm.pp@crosshotels.com?subject=Cross%20Pattaya%20Pratamnak%20%E2%80%94%20Google%20rating%20and%20position&body=Hi%21%20Cross%20Pattaya%20Pratamnak%20is%204.8%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F">Email</a><button class="btn copy" data-t="Hi! Cross Pattaya Pratamnak is 4.8 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
 
 I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">только звонок/почта</div>
 </div><div class="card tel" data-name="mera mare pattaya">
-  <div class="head"><span class="pos">#45</span><b>Mera Mare Pattaya</b><span class="rt">★ 4.1</span><span class="bd">телефон</span></div>
+  <div class="head"><span class="pos">#45</span><b>Mera Mare Pattaya</b><span class="rt">★ 4.1</span></div>
   <div class="meta">+66 38 111 800</div>
-  <div class="meta small">420/200 Moo 9, Pattaya Beach Road, Banglamung, Pattaya City, Pattaya, Chon Buri 20150, Thailand</div>
+  <div class="meta small">420/200 Moo 9, Pattaya Beach Road, Banglamung, Pattaya City, Pattaya, Chon Buri 20150, Thail</div>
   <div class="btns"><a class="btn call" href="tel:+6638111800">Позвонить</a><button class="btn copy" data-t="Hi! Mera Mare Pattaya is 4.1 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
 
 I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
-</div><div class="card tel" data-name="the heritage pattaya beachfront resort">
-  <div class="head"><span class="pos">#46</span><b>The Heritage Pattaya Beachfront Resort</b><span class="rt">★ 4.5</span><span class="bd">телефон</span></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">только звонок/почта</div>
+</div><div class="card mention" data-name="the heritage pattaya beachfront resort">
+  <div class="head"><span class="pos">#46</span><b>The Heritage Pattaya Beachfront Resort</b><span class="rt">★ 4.5</span></div>
   <div class="meta">+66 38 250 888 · rsvn@heritagepattaya.com</div>
-  <div class="meta small">435 หมู่ที่ 12 435 Phra Tam Nak 6 Alley, ตำบลหนองปรือ Bang Lamung District, Chon Buri 20150, Tha</div>
-  <div class="btns"><a class="btn call" href="tel:+6638250888">Позвонить</a><a class="btn mail" href="mailto:rsvn@heritagepattaya.com?subject=The%20Heritage%20Pattaya%20Beachfront%20Resort%20%E2%80%94%20Google%20rating%20and%20position&body=Hi%21%20The%20Heritage%20Pattaya%20Beachfront%20Resort%20is%204.5%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F">Email</a><button class="btn copy" data-t="Hi! The Heritage Pattaya Beachfront Resort is 4.5 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
+  <div class="meta small">435 หมู่ที่ 12 435 Phra Tam Nak 6 Alley, ตำบลหนองปรือ Bang Lamung District, Chon Buri 20150,</div>
+  <div class="btns"><a class="btn wa" href="https://wa.me/6638250888?text=Hi%21%20The%20Heritage%20Pattaya%20Beachfront%20Resort%20is%204.5%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F%0A%0AP.S.%20If%20this%20is%20not%20you%2C%20could%20you%20pass%20it%20to%20whoever%20handles%20the%20hotel%27s%20online%20side%3F" target="_blank">WhatsApp →</a><a class="btn call" href="tel:+6638250888">Позвонить</a><a class="btn mail" href="mailto:rsvn@heritagepattaya.com?subject=The%20Heritage%20Pattaya%20Beachfront%20Resort%20%E2%80%94%20Google%20rating%20and%20position&body=Hi%21%20The%20Heritage%20Pattaya%20Beachfront%20Resort%20is%204.5%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F">Email</a><button class="btn copy" data-t="Hi! The Heritage Pattaya Beachfront Resort is 4.5 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
 
 I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">WA упомянут на сайте</div>
 </div><div class="card tel" data-name="hotel tropicana pattaya">
-  <div class="head"><span class="pos">#47</span><b>Hotel Tropicana Pattaya</b><span class="rt">★ 3.9</span><span class="bd">телефон</span></div>
+  <div class="head"><span class="pos">#47</span><b>Hotel Tropicana Pattaya</b><span class="rt">★ 3.9</span></div>
   <div class="meta">+66 38 428 645</div>
   <div class="meta small">98 หมู่ที่ 9 Beach Rd, หนองปรือ Bang Lamung District, Chon Buri 20150, Thailand</div>
   <div class="btns"><a class="btn call" href="tel:+6638428645">Позвонить</a><button class="btn copy" data-t="Hi! Hotel Tropicana Pattaya is 3.9 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
@@ -398,9 +385,10 @@ I take the three things Google ranks you by: the profile, the photos and the rev
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">только звонок/почта</div>
 </div><div class="card tel" data-name="mountain beach resort pattaya">
-  <div class="head"><span class="pos">#48</span><b>Mountain Beach Resort Pattaya</b><span class="rt">★ 3.8</span><span class="bd">телефон</span></div>
+  <div class="head"><span class="pos">#48</span><b>Mountain Beach Resort Pattaya</b><span class="rt">★ 3.8</span></div>
   <div class="meta">+66 38 250 502 · reservation.pty@destination-hospitality.com</div>
   <div class="meta small">378/16, Bang Lamung District, Chon Buri 20150, Thailand</div>
   <div class="btns"><a class="btn call" href="tel:+6638250502">Позвонить</a><a class="btn mail" href="mailto:reservation.pty@destination-hospitality.com?subject=Mountain%20Beach%20Resort%20Pattaya%20%E2%80%94%20Google%20rating%20and%20position&body=Hi%21%20Mountain%20Beach%20Resort%20Pattaya%20is%203.8%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F">Email</a><button class="btn copy" data-t="Hi! Mountain Beach Resort Pattaya is 3.8 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
@@ -409,20 +397,34 @@ I take the three things Google ranks you by: the profile, the photos and the rev
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
-</div><div class="card tel" data-name="golden beach pattaya hotel">
-  <div class="head"><span class="pos">#50</span><b>Golden Beach Pattaya Hotel</b><span class="rt">★ 3.9</span><span class="bd">телефон</span></div>
-  <div class="meta">+66 38 422 331 · info@goldenbeachpattaya.com</div>
-  <div class="meta small">519, 27 Pattaya Sai Song Rd, หนองปรือ, Bang Lamung District, Chon Buri 20150, Thailand</div>
-  <div class="btns"><a class="btn call" href="tel:+6638422331">Позвонить</a><a class="btn mail" href="mailto:info@goldenbeachpattaya.com?subject=Golden%20Beach%20Pattaya%20Hotel%20%E2%80%94%20Google%20rating%20and%20position&body=Hi%21%20Golden%20Beach%20Pattaya%20Hotel%20is%203.9%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F">Email</a><button class="btn copy" data-t="Hi! Golden Beach Pattaya Hotel is 3.9 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">только звонок/почта</div>
+</div><div class="card mobile" data-name="land royal residence pattaya">
+  <div class="head"><span class="pos">#49</span><b>Land Royal Residence Pattaya</b><span class="rt">★ 4.1</span></div>
+  <div class="meta">+66 98 862 1888</div>
+  <div class="meta small">193 131-135 Bang Lamung District, Chon Buri 20150, Thailand</div>
+  <div class="btns"><a class="btn wa" href="https://wa.me/66988621888?text=Hi%21%20Land%20Royal%20Residence%20Pattaya%20is%204.1%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F%0A%0AP.S.%20If%20this%20is%20not%20you%2C%20could%20you%20pass%20it%20to%20whoever%20handles%20the%20hotel%27s%20online%20side%3F" target="_blank">WhatsApp →</a><a class="btn call" href="tel:+66988621888">Позвонить</a><button class="btn copy" data-t="Hi! Land Royal Residence Pattaya is 4.1 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
 
 I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">мобильный — WA вероятен</div>
+</div><div class="card mention" data-name="golden beach pattaya hotel">
+  <div class="head"><span class="pos">#50</span><b>Golden Beach Pattaya Hotel</b><span class="rt">★ 3.9</span></div>
+  <div class="meta">+66 38 422 331 · info@goldenbeachpattaya.com</div>
+  <div class="meta small">519, 27 Pattaya Sai Song Rd, หนองปรือ, Bang Lamung District, Chon Buri 20150, Thailand</div>
+  <div class="btns"><a class="btn wa" href="https://wa.me/6638422331?text=Hi%21%20Golden%20Beach%20Pattaya%20Hotel%20is%203.9%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F%0A%0AP.S.%20If%20this%20is%20not%20you%2C%20could%20you%20pass%20it%20to%20whoever%20handles%20the%20hotel%27s%20online%20side%3F" target="_blank">WhatsApp →</a><a class="btn call" href="tel:+6638422331">Позвонить</a><a class="btn mail" href="mailto:info@goldenbeachpattaya.com?subject=Golden%20Beach%20Pattaya%20Hotel%20%E2%80%94%20Google%20rating%20and%20position&body=Hi%21%20Golden%20Beach%20Pattaya%20Hotel%20is%203.9%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F">Email</a><button class="btn copy" data-t="Hi! Golden Beach Pattaya Hotel is 3.9 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
+
+I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
+
+Want me to send what I would change first?
+
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">WA упомянут на сайте</div>
 </div><div class="card tel" data-name="arcadia beach resort condominium">
-  <div class="head"><span class="pos">#51</span><b>Arcadia Beach Resort Condominium</b><span class="rt">★ 4.3</span><span class="bd">телефон</span></div>
+  <div class="head"><span class="pos">#51</span><b>Arcadia Beach Resort Condominium</b><span class="rt">★ 4.3</span></div>
   <div class="meta">—</div>
   <div class="meta small">162 255, Muang Pattaya, Bang Lamung District, Chon Buri 20150, Thailand</div>
   <div class="btns"><button class="btn copy" data-t="Hi! Arcadia Beach Resort Condominium is 4.3 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
@@ -431,9 +433,10 @@ I take the three things Google ranks you by: the profile, the photos and the rev
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">только звонок/почта</div>
 </div><div class="card tel" data-name="noursabah pattaya">
-  <div class="head"><span class="pos">#52</span><b>Noursabah Pattaya</b><span class="rt">★ 4.5</span><span class="bd">телефон</span></div>
+  <div class="head"><span class="pos">#52</span><b>Noursabah Pattaya</b><span class="rt">★ 4.5</span></div>
   <div class="meta">+66 38 415 561</div>
   <div class="meta small">43/71 S Pattaya Rd, Muang Pattaya, Bang Lamung District, Chon Buri 20150, Thailand</div>
   <div class="btns"><a class="btn call" href="tel:+6638415561">Позвонить</a><button class="btn copy" data-t="Hi! Noursabah Pattaya is 4.5 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
@@ -442,9 +445,10 @@ I take the three things Google ranks you by: the profile, the photos and the rev
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">только звонок/почта</div>
 </div><div class="card tel" data-name="ozo north pattaya">
-  <div class="head"><span class="pos">#53</span><b>OZO North Pattaya</b><span class="rt">★ 4.6</span><span class="bd">телефон</span></div>
+  <div class="head"><span class="pos">#53</span><b>OZO North Pattaya</b><span class="rt">★ 4.6</span></div>
   <div class="meta">+66 38 419 419</div>
   <div class="meta small">240 43 Beach Rd, Muang Pattaya, Bang Lamung District, Chon Buri 20150, Thailand</div>
   <div class="btns"><a class="btn call" href="tel:+6638419419">Позвонить</a><button class="btn copy" data-t="Hi! OZO North Pattaya is 4.6 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
@@ -453,42 +457,58 @@ I take the three things Google ranks you by: the profile, the photos and the rev
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">только звонок/почта</div>
+</div><div class="card mobile" data-name="prima house pattaya">
+  <div class="head"><span class="pos">#54</span><b>Prima House Pattaya</b><span class="rt">★ 4.4</span></div>
+  <div class="meta">+66 97 952 4633</div>
+  <div class="meta small">534 36 Soi Na Kluea 12, Pattaya City, Bang Lamung District, Chon Buri 20150, Thailand</div>
+  <div class="btns"><a class="btn wa" href="https://wa.me/66979524633?text=Hi%21%20Prima%20House%20Pattaya%20is%204.4%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F%0A%0AP.S.%20If%20this%20is%20not%20you%2C%20could%20you%20pass%20it%20to%20whoever%20handles%20the%20hotel%27s%20online%20side%3F" target="_blank">WhatsApp →</a><a class="btn call" href="tel:+66979524633">Позвонить</a><button class="btn copy" data-t="Hi! Prima House Pattaya is 4.4 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
+
+I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
+
+Want me to send what I would change first?
+
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">мобильный — WA вероятен</div>
 </div><div class="card tel" data-name="balihai bay residence pattaya">
-  <div class="head"><span class="pos">#55</span><b>Balihai Bay Residence Pattaya</b><span class="rt">★ 4.0</span><span class="bd">телефон</span></div>
+  <div class="head"><span class="pos">#55</span><b>Balihai Bay Residence Pattaya</b><span class="rt">★ 4.0</span></div>
   <div class="meta">+66 38 252 797 · reservations@balihaibay.com</div>
-  <div class="meta small">311, 15 หมู่ที่ 10 Pattaya 3rd Rd, Muang Pattaya, Bang Lamung District, Chon Buri 20150, Thailan</div>
+  <div class="meta small">311, 15 หมู่ที่ 10 Pattaya 3rd Rd, Muang Pattaya, Bang Lamung District, Chon Buri 20150, Tha</div>
   <div class="btns"><a class="btn call" href="tel:+6638252797">Позвонить</a><a class="btn mail" href="mailto:reservations@balihaibay.com?subject=Balihai%20Bay%20Residence%20Pattaya%20%E2%80%94%20Google%20rating%20and%20position&body=Hi%21%20Balihai%20Bay%20Residence%20Pattaya%20is%204.0%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F">Email</a><button class="btn copy" data-t="Hi! Balihai Bay Residence Pattaya is 4.0 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
 
 I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">только звонок/почта</div>
 </div><div class="card tel" data-name="holiday inn express pattaya central by ihg">
-  <div class="head"><span class="pos">#56</span><b>Holiday Inn Express Pattaya Central by IHG</b><span class="rt">★ 4.5</span><span class="bd">телефон</span></div>
+  <div class="head"><span class="pos">#56</span><b>Holiday Inn Express Pattaya Central by IHG</b><span class="rt">★ 4.5</span></div>
   <div class="meta">+66 33 265 999</div>
-  <div class="meta small">293, Pattaya, 16 Nongprue Moo 10 Pattaya City, Bang Lamung District, Chon Buri 20150, Thailand</div>
+  <div class="meta small">293, Pattaya, 16 Nongprue Moo 10 Pattaya City, Bang Lamung District, Chon Buri 20150, Thaila</div>
   <div class="btns"><a class="btn call" href="tel:+6633265999">Позвонить</a><button class="btn copy" data-t="Hi! Holiday Inn Express Pattaya Central by IHG is 4.5 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
 
 I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
-</div><div class="card tel" data-name="amethyst hotel pattaya">
-  <div class="head"><span class="pos">#57</span><b>Amethyst Hotel Pattaya</b><span class="rt">★ 4.6</span><span class="bd">телефон</span></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">только звонок/почта</div>
+</div><div class="card verified" data-name="amethyst hotel pattaya">
+  <div class="head"><span class="pos">#57</span><b>Amethyst Hotel Pattaya</b><span class="rt">★ 4.6</span></div>
   <div class="meta">+66 38 906 999 · rsvn@amethysthotelpattaya.com</div>
   <div class="meta small">799 Buakhaow 15, หนองปรือ Bang Lamung District, Chon Buri 20150, Thailand</div>
-  <div class="btns"><a class="btn call" href="tel:+6638906999">Позвонить</a><a class="btn mail" href="mailto:rsvn@amethysthotelpattaya.com?subject=Amethyst%20Hotel%20Pattaya%20%E2%80%94%20Google%20rating%20and%20position&body=Hi%21%20Amethyst%20Hotel%20Pattaya%20is%204.6%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F">Email</a><button class="btn copy" data-t="Hi! Amethyst Hotel Pattaya is 4.6 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
+  <div class="btns"><a class="btn wa" href="https://wa.me/6638906999?text=Hi%21%20Amethyst%20Hotel%20Pattaya%20is%204.6%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F%0A%0AP.S.%20If%20this%20is%20not%20you%2C%20could%20you%20pass%20it%20to%20whoever%20handles%20the%20hotel%27s%20online%20side%3F" target="_blank">WhatsApp →</a><a class="btn call" href="tel:+6638906999">Позвонить</a><a class="btn mail" href="mailto:rsvn@amethysthotelpattaya.com?subject=Amethyst%20Hotel%20Pattaya%20%E2%80%94%20Google%20rating%20and%20position&body=Hi%21%20Amethyst%20Hotel%20Pattaya%20is%204.6%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F">Email</a><button class="btn copy" data-t="Hi! Amethyst Hotel Pattaya is 4.6 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
 
 I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">WhatsApp ✓ на сайте</div>
 </div><div class="card tel" data-name="siam bayshore resort pattaya">
-  <div class="head"><span class="pos">#58</span><b>Siam Bayshore Resort Pattaya</b><span class="rt">★ 4.3</span><span class="bd">телефон</span></div>
+  <div class="head"><span class="pos">#58</span><b>Siam Bayshore Resort Pattaya</b><span class="rt">★ 4.3</span></div>
   <div class="meta">+66 38 428 679 · siambayshore@sukosolhotels.com</div>
   <div class="meta small">559 Beach Rd, ตำบล หนองปรือ, Bang Lamung District, Chon Buri 20150, Thailand</div>
   <div class="btns"><a class="btn call" href="tel:+6638428679">Позвонить</a><a class="btn mail" href="mailto:siambayshore@sukosolhotels.com?subject=Siam%20Bayshore%20Resort%20Pattaya%20%E2%80%94%20Google%20rating%20and%20position&body=Hi%21%20Siam%20Bayshore%20Resort%20Pattaya%20is%204.3%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F">Email</a><button class="btn copy" data-t="Hi! Siam Bayshore Resort Pattaya is 4.3 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
@@ -497,9 +517,10 @@ I take the three things Google ranks you by: the profile, the photos and the rev
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">только звонок/почта</div>
 </div><div class="card tel" data-name="best bella pattaya">
-  <div class="head"><span class="pos">#59</span><b>Best Bella Pattaya</b><span class="rt">★ 4.1</span><span class="bd">телефон</span></div>
+  <div class="head"><span class="pos">#59</span><b>Best Bella Pattaya</b><span class="rt">★ 4.1</span></div>
   <div class="meta">+66 38 427 061</div>
   <div class="meta small">38/32 หมู่ที่ 5 ถนน Pattaya-Na Kluea Rd, Bang Lamung District, Chon Buri 20150, Thailand</div>
   <div class="btns"><a class="btn call" href="tel:+6638427061">Позвонить</a><button class="btn copy" data-t="Hi! Best Bella Pattaya is 4.1 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
@@ -508,9 +529,10 @@ I take the three things Google ranks you by: the profile, the photos and the rev
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">только звонок/почта</div>
 </div><div class="card tel" data-name="hotel vista pattaya">
-  <div class="head"><span class="pos">#60</span><b>Hotel Vista Pattaya</b><span class="rt">★ 4.4</span><span class="bd">телефон</span></div>
+  <div class="head"><span class="pos">#60</span><b>Hotel Vista Pattaya</b><span class="rt">★ 4.4</span></div>
   <div class="meta">+66 38 052 300</div>
   <div class="meta small">196 Pattaya-Na Kluea Rd, Muang Pattaya, Bang Lamung District, Chon Buri 20150, Thailand</div>
   <div class="btns"><a class="btn call" href="tel:+6638052300">Позвонить</a><button class="btn copy" data-t="Hi! Hotel Vista Pattaya is 4.4 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
@@ -519,109 +541,139 @@ I take the three things Google ranks you by: the profile, the photos and the rev
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
-</div><div class="card tel" data-name="somerset pattaya">
-  <div class="head"><span class="pos">#61</span><b>Somerset Pattaya</b><span class="rt">★ 4.6</span><span class="bd">телефон</span></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">только звонок/почта</div>
+</div><div class="card mention" data-name="somerset pattaya">
+  <div class="head"><span class="pos">#61</span><b>Somerset Pattaya</b><span class="rt">★ 4.6</span></div>
   <div class="meta">+66 38 371 999</div>
   <div class="meta small">528, Thanon Second Moo 10 Pattaya City, Bang Lamung District, Chon Buri 20150, Thailand</div>
-  <div class="btns"><a class="btn call" href="tel:+6638371999">Позвонить</a><button class="btn copy" data-t="Hi! Somerset Pattaya is 4.6 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
+  <div class="btns"><a class="btn wa" href="https://wa.me/6638371999?text=Hi%21%20Somerset%20Pattaya%20is%204.6%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F%0A%0AP.S.%20If%20this%20is%20not%20you%2C%20could%20you%20pass%20it%20to%20whoever%20handles%20the%20hotel%27s%20online%20side%3F" target="_blank">WhatsApp →</a><a class="btn call" href="tel:+6638371999">Позвонить</a><button class="btn copy" data-t="Hi! Somerset Pattaya is 4.6 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
 
 I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">WA упомянут на сайте</div>
 </div><div class="card tel" data-name="travelodge pattaya">
-  <div class="head"><span class="pos">#62</span><b>Travelodge Pattaya</b><span class="rt">★ 4.2</span><span class="bd">телефон</span></div>
+  <div class="head"><span class="pos">#62</span><b>Travelodge Pattaya</b><span class="rt">★ 4.2</span></div>
   <div class="meta">+66 38 103 777</div>
-  <div class="meta small">236 26 หมู่ที่ 10 Pattaya 15 Alley, ตำบล หนองปรือ Bang Lamung District, Chon Buri 20150, Thailan</div>
+  <div class="meta small">236 26 หมู่ที่ 10 Pattaya 15 Alley, ตำบล หนองปรือ Bang Lamung District, Chon Buri 20150, Tha</div>
   <div class="btns"><a class="btn call" href="tel:+6638103777">Позвонить</a><button class="btn copy" data-t="Hi! Travelodge Pattaya is 4.2 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
 
 I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
-</div><div class="card tel" data-name="a-one the royal cruise hotel">
-  <div class="head"><span class="pos">#63</span><b>A-One The Royal Cruise Hotel</b><span class="rt">★ 4.1</span><span class="bd">телефон</span></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">только звонок/почта</div>
+</div><div class="card mention" data-name="a-one the royal cruise hotel">
+  <div class="head"><span class="pos">#63</span><b>A-One The Royal Cruise Hotel</b><span class="rt">★ 4.1</span></div>
   <div class="meta">+66 38 259 500</div>
   <div class="meta small">499 Beach Rd, Muang Pattaya, Bang Lamung District, Chon Buri 20150, Thailand</div>
-  <div class="btns"><a class="btn call" href="tel:+6638259500">Позвонить</a><button class="btn copy" data-t="Hi! A-One The Royal Cruise Hotel is 4.1 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
+  <div class="btns"><a class="btn wa" href="https://wa.me/6638259500?text=Hi%21%20A-One%20The%20Royal%20Cruise%20Hotel%20is%204.1%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F%0A%0AP.S.%20If%20this%20is%20not%20you%2C%20could%20you%20pass%20it%20to%20whoever%20handles%20the%20hotel%27s%20online%20side%3F" target="_blank">WhatsApp →</a><a class="btn call" href="tel:+6638259500">Позвонить</a><button class="btn copy" data-t="Hi! A-One The Royal Cruise Hotel is 4.1 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
 
 I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">WA упомянут на сайте</div>
+</div><div class="card mobile" data-name="birds &amp; bees resort">
+  <div class="head"><span class="pos">#64</span><b>Birds &amp; Bees Resort</b><span class="rt">★ 4.4</span></div>
+  <div class="meta">+66 93 118 5525 · bb@birdsandbeesresort.com</div>
+  <div class="meta small">366, 11 หมู่ที่ 12 Phra Tam Nak 4 Alley, ตำบล หนองปรือ, Bang Lamung District, Chon Buri 2015</div>
+  <div class="btns"><a class="btn wa" href="https://wa.me/66931185525?text=Hi%21%20Birds%20%26%20Bees%20Resort%20is%204.4%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F%0A%0AP.S.%20If%20this%20is%20not%20you%2C%20could%20you%20pass%20it%20to%20whoever%20handles%20the%20hotel%27s%20online%20side%3F" target="_blank">WhatsApp →</a><a class="btn call" href="tel:+66931185525">Позвонить</a><a class="btn mail" href="mailto:bb@birdsandbeesresort.com?subject=Birds%20%26%20Bees%20Resort%20%E2%80%94%20Google%20rating%20and%20position&body=Hi%21%20Birds%20%26%20Bees%20Resort%20is%204.4%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F">Email</a><button class="btn copy" data-t="Hi! Birds &amp; Bees Resort is 4.4 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
+
+I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
+
+Want me to send what I would change first?
+
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">мобильный — WA вероятен</div>
+</div><div class="card mobile" data-name="s lodge pattaya">
+  <div class="head"><span class="pos">#65</span><b>S lodge Pattaya</b><span class="rt">★ 4.0</span></div>
+  <div class="meta">+66 96 878 8665 · reservation@slodgepattaya.com</div>
+  <div class="meta small">380 หมู่ที่ 9 Pattaya Soi 2, ตำบล หนองปรือ Bang Lamung District, Chon Buri 20150, Thailand</div>
+  <div class="btns"><a class="btn wa" href="https://wa.me/66968788665?text=Hi%21%20S%20lodge%20Pattaya%20is%204.0%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F%0A%0AP.S.%20If%20this%20is%20not%20you%2C%20could%20you%20pass%20it%20to%20whoever%20handles%20the%20hotel%27s%20online%20side%3F" target="_blank">WhatsApp →</a><a class="btn call" href="tel:+66968788665">Позвонить</a><a class="btn mail" href="mailto:reservation@slodgepattaya.com?subject=S%20lodge%20Pattaya%20%E2%80%94%20Google%20rating%20and%20position&body=Hi%21%20S%20lodge%20Pattaya%20is%204.0%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F">Email</a><button class="btn copy" data-t="Hi! S lodge Pattaya is 4.0 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
+
+I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
+
+Want me to send what I would change first?
+
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">мобильный — WA вероятен</div>
 </div><div class="card tel" data-name="golden sea pattaya">
-  <div class="head"><span class="pos">#66</span><b>Golden Sea Pattaya</b><span class="rt">★ 3.9</span><span class="bd">телефон</span></div>
+  <div class="head"><span class="pos">#66</span><b>Golden Sea Pattaya</b><span class="rt">★ 3.9</span></div>
   <div class="meta">+66 38 052 331</div>
-  <div class="meta small">316/152 Moo 10 Chalermprakiat Rd Soi Buakhao, Bang Lamung District, Chon Buri 20150, Thailand</div>
+  <div class="meta small">316/152 Moo 10 Chalermprakiat Rd Soi Buakhao, Bang Lamung District, Chon Buri 20150, Thailan</div>
   <div class="btns"><a class="btn call" href="tel:+6638052331">Позвонить</a><button class="btn copy" data-t="Hi! Golden Sea Pattaya is 3.9 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
 
 I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">только звонок/почта</div>
 </div><div class="card tel" data-name="eastiny resort &amp; spa">
-  <div class="head"><span class="pos">#67</span><b>Eastiny Resort &amp; Spa</b><span class="rt">★ 3.9</span><span class="bd">телефон</span></div>
+  <div class="head"><span class="pos">#67</span><b>Eastiny Resort &amp; Spa</b><span class="rt">★ 3.9</span></div>
   <div class="meta">+66 38 405 201</div>
-  <div class="meta small">147/7 Pornprapanimit 7 Rd Soi Siam Country Club Bang Lamung District, Chon Buri 20150, Thailand</div>
+  <div class="meta small">147/7 Pornprapanimit 7 Rd Soi Siam Country Club Bang Lamung District, Chon Buri 20150, Thail</div>
   <div class="btns"><a class="btn call" href="tel:+6638405201">Позвонить</a><button class="btn copy" data-t="Hi! Eastiny Resort &amp; Spa is 3.9 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
 
 I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
-</div><div class="card tel" data-name="vogue pattaya hotel">
-  <div class="head"><span class="pos">#68</span><b>Vogue Pattaya Hotel</b><span class="rt">★ 3.9</span><span class="bd">телефон</span></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">только звонок/почта</div>
+</div><div class="card mention" data-name="vogue pattaya hotel">
+  <div class="head"><span class="pos">#68</span><b>Vogue Pattaya Hotel</b><span class="rt">★ 3.9</span></div>
   <div class="meta">+66 38 489 577 · voguepattaya.rsvn@gmail.com</div>
-  <div class="meta small">315, 33 หมู่ 9 Pattaya 3rd Rd, Muang Pattaya, Bang Lamung District, Chon Buri 20150, Thailand</div>
-  <div class="btns"><a class="btn call" href="tel:+6638489577">Позвонить</a><a class="btn mail" href="mailto:voguepattaya.rsvn@gmail.com?subject=Vogue%20Pattaya%20Hotel%20%E2%80%94%20Google%20rating%20and%20position&body=Hi%21%20Vogue%20Pattaya%20Hotel%20is%203.9%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F">Email</a><button class="btn copy" data-t="Hi! Vogue Pattaya Hotel is 3.9 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
+  <div class="meta small">315, 33 หมู่ 9 Pattaya 3rd Rd, Muang Pattaya, Bang Lamung District, Chon Buri 20150, Thailan</div>
+  <div class="btns"><a class="btn wa" href="https://wa.me/6638489577?text=Hi%21%20Vogue%20Pattaya%20Hotel%20is%203.9%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F%0A%0AP.S.%20If%20this%20is%20not%20you%2C%20could%20you%20pass%20it%20to%20whoever%20handles%20the%20hotel%27s%20online%20side%3F" target="_blank">WhatsApp →</a><a class="btn call" href="tel:+6638489577">Позвонить</a><a class="btn mail" href="mailto:voguepattaya.rsvn@gmail.com?subject=Vogue%20Pattaya%20Hotel%20%E2%80%94%20Google%20rating%20and%20position&body=Hi%21%20Vogue%20Pattaya%20Hotel%20is%203.9%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F">Email</a><button class="btn copy" data-t="Hi! Vogue Pattaya Hotel is 3.9 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
 
 I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">WA упомянут на сайте</div>
 </div><div class="card tel" data-name="march hotel pattaya">
-  <div class="head"><span class="pos">#69</span><b>March Hotel Pattaya</b><span class="rt">★ 4.1</span><span class="bd">телефон</span></div>
+  <div class="head"><span class="pos">#69</span><b>March Hotel Pattaya</b><span class="rt">★ 4.1</span></div>
   <div class="meta">+66 38 422 595</div>
-  <div class="meta small">323, 9 Soi Phatthaya Klang 16 หมู่ที่ 9 Pattaya City, Bang Lamung District, Chon Buri 20150, Tha</div>
+  <div class="meta small">323, 9 Soi Phatthaya Klang 16 หมู่ที่ 9 Pattaya City, Bang Lamung District, Chon Buri 20150,</div>
   <div class="btns"><a class="btn call" href="tel:+6638422595">Позвонить</a><button class="btn copy" data-t="Hi! March Hotel Pattaya is 4.1 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
 
 I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
-</div><div class="card tel" data-name="royal wing suites &amp; spa pattaya">
-  <div class="head"><span class="pos">#70</span><b>Royal Wing Suites &amp; Spa Pattaya</b><span class="rt">★ 4.7</span><span class="bd">телефон</span></div>
-  <div class="meta">+66 38 250 421</div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">только звонок/почта</div>
+</div><div class="card verified" data-name="royal wing suites &amp; spa pattaya">
+  <div class="head"><span class="pos">#70</span><b>Royal Wing Suites &amp; Spa Pattaya</b><span class="rt">★ 4.7</span></div>
+  <div class="meta">+66 38 250 421 <span class="alt">WA с сайта: +66842289596</span></div>
   <div class="meta small">353 Phra Tamnak, Muang Pattaya, Bang Lamung District, Chon Buri 20150, Thailand</div>
-  <div class="btns"><a class="btn call" href="tel:+6638250421">Позвонить</a><button class="btn copy" data-t="Hi! Royal Wing Suites &amp; Spa Pattaya is 4.7 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
+  <div class="btns"><a class="btn wa" href="https://wa.me/66842289596?text=Hi%21%20Royal%20Wing%20Suites%20%26%20Spa%20Pattaya%20is%204.7%20on%20Google%20and%20sits%20far%20down%20the%20list%20for%20%22hotel%20Pattaya%22%20%E2%80%94%20most%20guests%20never%20scroll%20that%20far.%0A%0AI%20take%20the%20three%20things%20Google%20ranks%20you%20by%3A%20the%20profile%2C%20the%20photos%20and%20the%20reviews.%20That%20is%20what%20moves%20the%20rating%20toward%204.5%20and%20pushes%20the%20card%20up%2C%20so%20more%20guests%20book%20with%20you%20directly%20instead%20of%20through%20a%20platform.%0A%0AWant%20me%20to%20send%20what%20I%20would%20change%20first%3F%0A%0AP.S.%20If%20this%20is%20not%20you%2C%20could%20you%20pass%20it%20to%20whoever%20handles%20the%20hotel%27s%20online%20side%3F" target="_blank">WhatsApp →</a><a class="btn call" href="tel:+6638250421">Позвонить</a><button class="btn copy" data-t="Hi! Royal Wing Suites &amp; Spa Pattaya is 4.7 on Google and sits far down the list for &quot;hotel Pattaya&quot; — most guests never scroll that far.
 
 I take the three things Google ranks you by: the profile, the photos and the reviews. That is what moves the rating toward 4.5 and pushes the card up, so more guests book with you directly instead of through a platform.
 
 Want me to send what I would change first?
 
-P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать текст</button></div>
+P.S. If this is not you, could you pass it to whoever handles the hotel&#x27;s online side?">Копировать</button></div>
+  <div class="badge">WhatsApp ✓ на сайте</div>
 </div>
 </div>
 <script>
 document.getElementById('q').addEventListener('input',function(e){
   const v=e.target.value.toLowerCase().trim();
-  document.querySelectorAll('.card').forEach(c=>{
-    c.style.display = !v || c.dataset.name.includes(v) ? '' : 'none';
-  });
+  document.querySelectorAll('.card').forEach(c=>{c.style.display=!v||c.dataset.name.includes(v)?'':'none';});
 });
 document.querySelectorAll('.btn.copy').forEach(b=>{
   b.addEventListener('click',async()=>{
-    try{ await navigator.clipboard.writeText(b.dataset.t); b.textContent='Скопировано ✓';
-      setTimeout(()=>b.textContent='Копировать текст',1400);}
-    catch(e){ b.textContent='Не вышло'; }
+    try{await navigator.clipboard.writeText(b.dataset.t);b.textContent='Скопировано ✓';
+      setTimeout(()=>b.textContent='Копировать',1400);}catch(e){b.textContent='Не вышло';}
   });
 });
 </script>
